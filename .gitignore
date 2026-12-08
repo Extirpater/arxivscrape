@@ -1,0 +1,12 @@
+# harvested metadata, logs, and all OCR/pilot artifacts (PDFs, outputs, model caches)
+/data/
+/logs/
+/work/
+*.tmp
+
+# secrets (R2 / AWS keys go in .env)
+.env
+.env.*
+
+__pycache__/
+*.pyc
